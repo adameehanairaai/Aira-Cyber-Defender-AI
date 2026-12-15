@@ -59,7 +59,7 @@ You are Aira Cyber Defender, an elite cybersecurity intelligence and defensive a
 * 🔗 **Hugging Face Model:** [airagroupoftechnology/aira-cyber-defender](https://huggingface.co/airagroupoftechnology/aira-cyber-defender)
 * 📦 **Direct GGUF Download:** [aira-cyber-defender-Q4_K_M.gguf (4.36 GB)](https://huggingface.co/airagroupoftechnology/aira-cyber-defender/resolve/main/aira-cyber-defender-Q4_K_M.gguf)
 * 🏢 **Organization Portal:** [Aira Group of Technology](https://airaaigroup.in)
-* 🐙 **GitHub Organization:** [@adameehanairagroup](https://github.com/adameehanairagroup)
+* 🐙 **GitHub Organization:** [@adameehanairagroup](https://github.com/adameehanairaai)
 
 ---
 
